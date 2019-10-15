@@ -1,0 +1,6 @@
+## Pair Programming
+There is often the question of why. But there are a lot of reasons to pair program. From improvement in code quality to a better understanding of the material and job readiness. While programming with a partner is often not as efferent as working alone collaboration of yeilds better code. Having two eyes can often be better then one. Partner programming can also lead to a better understanding of the material. This is a two way street, for those who don't understand what they are looking at it often helps to have someone else explain the concepts to then. On the flip side for those who think they understand the material at hand it's often beneficial to learn how to phrase that in a way others can understand. Lastly this is good practice for professional work. Many companies use partner programming and learning how to work with someone now will be beneficial in the long run.
+
+## JQuery
+Allows for easier manipulation of elements by using CSS selectors. While there are was to do DOM manipulation in vanilla JS using JQuery it simplifies the process considerably. A lot of common code used in DOM manipulation can be simplified from 3+ lines in to one. 
+Side Notes: All JQuery starts with a $ sign. Most (if not all) CSS selectors can be used in JQuery functions. Styling and Event Listeners are often more efficient in JQuery.
