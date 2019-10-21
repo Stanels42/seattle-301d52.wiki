@@ -1,1 +1,6 @@
 # Read 3
+### Flexbox
+This is one of several different ways to style using CSS. Flexbox is particularly good at laying out objects that you know the order that they should be displayed in. Everything is displayed in a line that you can have wrap once hitting the edge of the container. I found that hierarchy of different elements is very important with this method. Being able to break apart your HTML into elements that stack nicely and farther breaking it down from there.
+
+### Handlebars
+A templating code library to make easily reusable sets of HTML. Any time that you want to make a dynamic number of HTML elements with the same structure. The library can be recognized by the use of double curly braces (`{{variableName}}`). There are cases where 3 curly braces would be used as but that is saved for when there is HTML code inside that you want to render as actual HTML and not just text. One really nice feature that I found with Handle bars is that you can fill out any information that you would normally be able to type in HTML and that includes values of attributes. Say if you needed to have your code fill out the class tag on elements Handlebars can do that.
