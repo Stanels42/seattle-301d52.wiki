@@ -1,0 +1,5 @@
+# Read 6
+### Node, Express, And API's
+I read the entire article but didn't see much on Express or API's but I do feel I have a better understanding of the uses of Node. Using node on both the front and back-end makes for easier communication between the code bases since they are using similar operations. Like the JavaScript we have used thus far Node is also event based to say that nothing happens until some external event triggers it. This allows for asynchronous code and to run multiple requests at once. The trade off is that Node is single thread and will still only handle one request at a time. There are ways to work around this limitation by assigning different tasks to different threads.
+
+I didn't see this covered in the reading but I was still wondering about importing API's and doing more complicated events server side because we didn't get that deep into server side development.
