@@ -1,1 +1,6 @@
 ## Read 4
+_Note:_This reading was more practice focused but I will try to summarize my experiences.
+### CSS Grid
+Similar to Flexbox this is a CSS 'short hand' for controlling the layout of a web page. Also like FlexBox the placement of objects is entirely based off their parent and the properties don't carry down the hierarchy. There are some main takeaways that I got from the Garden Practice. First that I feel that Grid is a little more complicated to set up. You have to define the width/height of the different rows and columns in the display as well as the positioning of the elements relative to that. Simply there is more code that needs to be applied to the project style sheet to get Grid working. There are shorthands but they come at the cost of added confusion. The trade off tho is more control over the elements in the space. One of the big limitations of Flexbox is that you cant always fit objects into the empty space. With grid this is easily avoided because you are allowed to specify an exact location.
+### Regex
+A powerful tool for input validation. It can take a second to be able to understand the syntax of Regex but once you get a hang of it the uses become apparent. It allows you to specify down to the letter and capitalization of what an input needs to be. 
