@@ -6,3 +6,4 @@ SQL is a database language designed for the easy access and manipulation of data
 * WHERE: Last the where command is placed before you start adding special search options for searching the table
 
 Fun Fact: When using the like command in SQL it can be combined with Regex to an extent.
+I probably missed something but How do you pull data from and SQL table? And how will we access this from JavaScript?
