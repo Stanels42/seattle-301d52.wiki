@@ -7,7 +7,7 @@ Unlike Github Pages that can only host entirely front end pages like we were wor
 4. Set Heroku to deploy automatically from the master Github branch
 There you go now you have a working site on Heroku.
 
-Some notes about severs using express:
+#### Some notes about severs using express:
 * Remember to include a app.listen. The server won't run till you do.
 * Don't console log the request. you will rarely need all that information. Get the request.query.
 * There are 4 (A 5th was added now) installs you need:
