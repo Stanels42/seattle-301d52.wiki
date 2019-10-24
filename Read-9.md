@@ -1,0 +1,8 @@
+## Read 9
+### Cache Invalidation
+#### Refactoring
+This becomes more of a problem the larger the code base but refactoring is all about keeping things simple concise and modular. Simple: No block of code should feel like it's doing everything. It it does you done goofed. Keep each section strictly about what the function name says it's about. Concise: If there is a easier way of doing something the well do that. There are often packages or methods that will make your code base much cleaner. Modular: Make it flexible. This is an advantage of having shorter functions. They can do one job and do it well but also be able to be reused if that task is needed again. Also think about the scailability of your code. A 6 mile constructor function isn't going to work on large applications. Think about what you can do to future proof your code.
+#### Functional Programming
+This idea comes a lot from what was just covered, but the general idea is to break up your code into many specialized different functions. Since these functions all have a specific job coding becomes more about how you hook these little pieces together rather then trying to write a few MASSIVE functions that mostly run by themselves. In the short term it might feel excessive making more functions but as a project increases in size having everything in little parts will make it far easier to reuse and piece together.
+##### Promise.all
+These are different built in methods for the promise object. They allow for you to better control the behavior of different promises as well as have a chance to wait on multiple.
