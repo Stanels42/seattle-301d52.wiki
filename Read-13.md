@@ -1,1 +1,5 @@
 ## Read 13
+### Sending Form Data
+This covers a fair bit of what we have been doing in our lab recently. 
+And before I stat rambling you can make a .get call with a form? I thought a .get happened when you first load up a page.
+Now differences between .get and .post in about 150 words. Thus far we have been using .get. This method sends the information that the website is trying to pass to the server in the URL tag it's very easy to see in the header. Usually after the last `/` that is fallowed by ? you can see the queried data. While convenient it's not very secretive. You don't always want everyone to be able to see what you are passing the server. Notice I didn't say private because .post is not encrypted. Instead the information is stored in the HTTP request. This requires another line of code server side to be able to access.
