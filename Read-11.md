@@ -1,2 +1,5 @@
 ## Read 11
-### EJS
+### EJS The Summary
+'Or like the double curly braces in handlebars' Much like Handlebars EJS is a language designed to make building out HTML pages much easier. Unlike Handlebars tho EJS looks a lot more like a combination of HTML and JavaScript and is only used on the back-end. Once the file is constructed then is it is formatted and can be sent to the user (front-end). After the install of the EJS package there are 2 parts that go into it. First the views folder. To set up EJS the program will look for a folder that is labeled 'views' to contain the .ejs files themselves. The second part is inside those files. For the most part they will look like a normal HTML file except for where you wanna insert variables. There it is highlighted by add the `%` sign also called a strawberry. If you you want the code to evaluate as HTML add a = sign.
+
+What is the EJS callback function used for? Is it for if you have a .then() function?
